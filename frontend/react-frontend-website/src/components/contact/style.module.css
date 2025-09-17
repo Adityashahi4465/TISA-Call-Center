@@ -1,0 +1,7 @@
+.gradient_bg{
+    background: linear-gradient(115deg, rgba(142, 134, 226, 0.24) 17.08%, rgba(226, 223, 254, 0.12) 39.71%, rgba(139, 130, 233, 0.32) 63.92%);
+   
+}
+.gradient_button{
+    background: linear-gradient(91deg, #E3D7E8 -30.6%, #FFF 50.38%, #E0D3E6 115.59%);
+}
